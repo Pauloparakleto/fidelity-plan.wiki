@@ -1,1 +1,1 @@
-![Database Relationship v03](https://res.cloudinary.com/dilwtauny/image/upload/v1639319613/fidelity-plan/fidelity-plan-v3_hor8zm.jpg)
+![](https://res.cloudinary.com/dilwtauny/image/upload/v1639320399/fidelity-plan/Fidelity-plan-v03-grip_xzudyh.jpg)
